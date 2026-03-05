@@ -1,0 +1,40 @@
+{
+  "courses": [
+    {
+      "name": "nghiamn1",
+      "description": "heocon123",
+      "id": "8fcc"
+    },
+    {
+      "id": "7277",
+      "name": "",
+      "description": ""
+    },
+    {
+      "name": "",
+      "description": "",
+      "id": "908e"
+    },
+    {
+      "id": "5bcd",
+      "name": "",
+      "description": ""
+    },
+    {
+      "name": "nghiamn12",
+      "description": "heocon123",
+      "id": "5de1"
+    },
+    {
+      "id": "50f2",
+      "name": "",
+      "description": ""
+    },
+    {
+      "id": "0d96",
+      "name": "snsshú",
+      "description": "snssjsn"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
